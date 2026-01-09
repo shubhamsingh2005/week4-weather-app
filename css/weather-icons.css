@@ -1,0 +1,6 @@
+/* minimal icon classes for demo - keep simple emoji fallback */
+.icon-sunny::before{content:'☀️';font-size:1.4rem}
+.icon-clouds::before{content:'☁️';font-size:1.2rem}
+.icon-rain::before{content:'🌧️';font-size:1.2rem}
+.icon-snow::before{content:'❄️';font-size:1.2rem}
+.icon-mist::before{content:'🌫️';font-size:1.1rem}

@@ -1,0 +1,6 @@
+/* Additional responsive tweaks */
+@media (max-width:560px){
+  .header{flex-direction:column;align-items:flex-start}
+  .controls{margin-top:8px;display:flex;gap:8px;width:100%}
+  .units{order:2}
+}

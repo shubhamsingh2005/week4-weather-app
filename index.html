@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/weather-icons.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+        <div class="header-left">
+          <h1 class="brand">Weather Dashboard</h1>
+          <p class="subtitle">Real-time weather — search, save favorites, and switch units</p>
+        </div>
+        <div class="controls">
+          <div class="search">
+            <input id="search-input" type="search" placeholder="Search city..." aria-label="Search city">
+            <div id="autocomplete" class="autocomplete" aria-hidden="true"></div>
+            <button id="search-btn" title="Search">🔍</button>
+          </div>
+          <div class="units" role="tablist" aria-label="Units">
+            <button id="unit-c" class="active" aria-pressed="true">°C</button>
+            <button id="unit-f" aria-pressed="false">°F</button>
+          </div>
+          <button id="theme-toggle" class="theme-toggle" title="Toggle dark mode">🌓</button>
+        </div>
+    </header>
+
+    <div id="spinner" class="spinner hidden" aria-hidden="true">
+      <div class="spinner-ring"><div></div><div></div><div></div><div></div></div>
+    </div>
+    <section id="loading" class="loading hidden">Loading…</section>
+    <section id="error" class="error hidden"></section>
+
+    <section class="weather-container">
+      <div id="current" class="current-card">
+        <!-- Current weather will be rendered here -->
+      </div>
+
+      <div id="forecast" class="forecast-cards">
+        <!-- Forecast cards will be rendered here -->
+      </div>
+
+      <aside class="favorites">
+        <h3>Favorites</h3>
+        <ul id="favorites-list"></ul>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <button id="use-location">Use my location 📍</button>
+    </footer>
+  </main>
+
+  <script src="/env.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
